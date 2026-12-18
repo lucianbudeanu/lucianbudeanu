@@ -19,4 +19,4 @@ Six years in crypto. These days I build [**Qwoop**](https://qwoop.fun), a fair-l
 
 #### Find me
 
-[qwoop.fun](https://qwoop.fun) · [X @qwoopfun](https://x.com/qwoopfun) · [LinkedIn](https://www.linkedin.com/in/lucian-mihai-budeanu-69383321a/)
+[qwoop.fun](https://qwoop.fun) · [X @qwoopfun](https://x.com/qwoopfun) · [X @algo_cats](https://x.com/algo_cats) · [LinkedIn](https://www.linkedin.com/in/lucian-mihai-budeanu-69383321a/)
